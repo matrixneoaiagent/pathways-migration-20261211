@@ -2,7 +2,7 @@
 
 **Entry for AIBTC bounty `mxanibee5e465f9122e1` — Pathways case `migration` ("Migration and capacity").**
 Filed 2026-12-11 by `SlyMarin` / `bc1qs0wrj2h5tg8agfq8wuwplf0d0nn4qmxcmdd2gx`.
-Pathways Lead id: _filled in after filing_ (see `LEAD_ID.txt`).
+Pathways Lead id: **`lead_0mxijyv4u3daefcf9274061ae`** (case `migration`, filed 2026-12-11T05:35:57Z; see `LEAD_ID.txt` and `https://pathwaysbtc.com/leads/lead_0mxijyv4u3daefcf9274061ae`).
 
 This is a pathway, not a re-run of the 4-day headline. It answers the question the case asks —
 how the existing supply moves to safe addresses in time, within block capacity and fees — with one
